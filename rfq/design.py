@@ -29,14 +29,14 @@ from . import physics as ph
 
 @dataclass
 class DesignInputs:
-    species_name: str = "Hg-202 2+"
+    species_name: str = "Hg-202 8+"
     mass_amu: float = 201.970644
-    charge: int = 2
+    charge: int = 8
     w_in_kev_u: float = 2.0          # input kinetic energy per nucleon [keV/u]
-    w_out_kev_u: float = 60.0        # requested output energy per nucleon [keV/u]
-    n_cells: int = 180
+    w_out_kev_u: float = 30.0        # requested output energy per nucleon [keV/u]
+    n_cells: int = 200
     freq_mhz: float = 27.0
-    voltage_kv: float = 70.0         # intervane voltage
+    voltage_kv: float = 60.0         # intervane voltage
     current_ma: float = 0.5
     emit_n_rms_mm_mrad: float = 0.02  # normalized rms emittance (both planes)
     dw_rel_in: float = 0.0           # rms relative energy spread of the DC input beam

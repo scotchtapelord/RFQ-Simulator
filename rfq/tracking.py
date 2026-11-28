@@ -33,8 +33,8 @@ class TrackSettings:
     n_particles: int = 1000
     steps_per_cell: int = 12
     space_charge: bool = True
-    alpha_in: float = 1.0        # input Twiss alpha (both planes)
-    beta_in_m: float = 0.05      # input Twiss beta [m/rad] (= mm/mrad)
+    alpha_in: float = 1.4        # input Twiss alpha (both planes)
+    beta_in_m: float = 0.07      # input Twiss beta [m/rad] (= mm/mrad)
     seed: int = 1
     accepted_dw: float = 0.05    # relative energy window for "accelerated"
 

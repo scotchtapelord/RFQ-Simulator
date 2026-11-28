@@ -74,6 +74,8 @@ Run the tests with `pip install pytest && python -m pytest tests`.
 
 ## Notes for heavy ions (Hg)
 
+The default example is Hg-202 8+, 2 to 30 keV/u, 27 MHz, 60 kV, 200 cells. That gives a 4.7 m RFQ with r0 = 7.2 mm, σt0 ≈ 38°/period and a peak field of 1.6× Kilpatrick. It tracks with 100% transmission before optimization.
+
 With a small charge-to-mass ratio (Hg 4+: q/A ≈ 0.02), the transverse focusing
 B = qVλ²/(mc²r0²) is weak at fields the Kilpatrick limit allows. The Summary
 tab warns when σt0 is below about 20°/period. The levers are a higher charge
