@@ -339,4 +339,13 @@ def initial_guess(inp: DesignInputs) -> DesignParams:
         else:
             break
     p.r0_mm = float(np.clip(r0, *DesignParams.BOUNDS["r0_mm"]))
+    # the modulated vanes raise the tip field above the unmodulated estimate,
+    # so grow r0 until the whole generated design respects the bravery limit
+    for _ in range(40):
+        d = generate(inp, p)
+        worst = float(d.es_ratio.max())
+        if worst <= inp.bravery or p.r0_mm >= DesignParams.BOUNDS["r0_mm"][1]:
+            break
+        p.r0_mm = float(min(p.r0_mm * max(1.005, (worst / inp.bravery) ** 1.2),
+                            DesignParams.BOUNDS["r0_mm"][1]))
     return p
