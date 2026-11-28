@@ -16,7 +16,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Python 3.10 or newer. `pyamg` is optional. It makes the 3D solves faster.
+Python 3.10 or newer. `pyamg` is optional (`pip install pyamg`) and makes the 3D solves faster; the app falls back to SciPy solvers without it.
 
 Run the tests with `pip install pytest && python -m pytest tests`.
 

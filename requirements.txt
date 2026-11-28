@@ -2,4 +2,5 @@ numpy>=1.24
 scipy>=1.10
 matplotlib>=3.7
 PySide6>=6.5
-pyamg>=5.0   # optional: faster 3D electrostatic solves
+# Optional, for faster 3D electrostatic solves (skip it if it fails to build):
+#   pip install pyamg
